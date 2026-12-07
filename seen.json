@@ -1,6 +1,4 @@
 {
-  "yeInit": true,
-  "threeRoomInit": true,
   "ev10": [
     "ev10-329010",
     "ev10-328946",
@@ -302,6 +300,7 @@
     "ev10-346328",
     "ev10-346508"
   ],
+  "threeRoomInit": true,
   "bina": [
     "bina-6437869",
     "bina-6437890",
@@ -1844,5 +1843,6 @@
     "ye-255983",
     "ye-256028",
     "ye-257315"
-  ]
+  ],
+  "yeInit": true
 }
